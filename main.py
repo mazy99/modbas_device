@@ -1,4 +1,5 @@
 import minimalmodbus
+from interface import GraphApp
 
 from climate_sensore import ClimateSensorDevice
 from get_port import get_port
@@ -30,3 +31,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    GraphApp().run()

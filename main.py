@@ -1,9 +1,9 @@
 import minimalmodbus
-from interface import GraphApp
 
 from climate_sensore import ClimateSensorDevice
 from get_port import get_port
 from modbas_devices import ModbasDevice
+from ui import GraphApp
 
 
 def main():

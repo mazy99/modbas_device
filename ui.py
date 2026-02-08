@@ -64,8 +64,6 @@ class DualGraph(Container):
 class GraphApp(App):
     """Приложение для отображения данных температуры и влажности."""
 
-    CSS_PATH = "styles/styles.tcss"
-
     BINDINGS = [("d", "toggle_dark", "Переключить темную тему")]
 
     def compose(self) -> ComposeResult:
